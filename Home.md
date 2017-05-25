@@ -6,19 +6,11 @@
 
 * SSH not supporting RSA1 keys
 
-## Remaining issues
-
 * `apt` complains that the kernel package does not support non-PAE kernels.
-  Missing `/proc/cpuinfo` in VNFS chroot. Possible solution (are all these mounts necessary?):
+  Missing `/proc/cpuinfo` in VNFS chroot. Apparently it is enough to mount /proc in chroot to solve this.
+  `wwmkchroot` for ubuntu already does this.
 
-      #!/bin/bash
-      mount -o bind /proc proc
-      mount -o bind /sys sys
-      mount -o bind /dev dev
-      chroot .
-      umount proc sys dev
-
-  How about just `mount -tproc none ./proc` or using `schroot`?
+## Remaining issues
 
 * Locales not generated.
 
@@ -44,4 +36,4 @@
 
 # Notes on making Ubuntu package
 
-TODO
+THe first version is in the `ubuntu` branch.
