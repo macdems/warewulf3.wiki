@@ -34,6 +34,10 @@
   after you chroot. The question is whether this can be done once of each
   provisioned node needs different id.
 
+* Stateful provisioning does not work. The problem is that
+  `provision/initramfs/capabilities/setup-filesystems/80-mkbootable` does not
+  install GRUB properly. It needs rework to better consider for a distro.
+
 # Notes on making Ubuntu package
 
-THe first version is in the `ubuntu` branch.
+The first version is in the `ubuntu` branch.
