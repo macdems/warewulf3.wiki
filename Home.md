@@ -1,4 +1,4 @@
-# Notes on modifying Warewulf fo support Ubuntu:
+# Notes on modifying Warewulf to support Ubuntu
 
 ## Solved issues
 
